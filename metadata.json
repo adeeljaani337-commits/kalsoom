@@ -1,0 +1,6 @@
+{
+  "name": "Haseeb Resume Builder Pro",
+  "description": "Premium full-stack SaaS Resume Builder featuring real-time AI scoring, ATS compatibility grading, interactive customizable templates, live preview, and high-fidelity PDF exports with luxury glassmorphism visual styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
